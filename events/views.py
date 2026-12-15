@@ -3,9 +3,9 @@ from django.shortcuts import render, get_object_or_404, redirect
 from django.contrib import messages
 from django.contrib.auth import login
 from django.contrib.auth.forms import UserCreationForm
-
 from .models import Event
 from .forms import RegistrationForm
+
 
 
 def home(request):
@@ -62,3 +62,5 @@ def register(request):
     return render(request, 'registration/register.html', {
         'form': form
     })
+
+
