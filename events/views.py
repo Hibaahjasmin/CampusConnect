@@ -35,6 +35,7 @@ def register(request):
 
 
 
+
 @api_view(['GET'])
 def event_list(request):
     events = Event.objects.all()
